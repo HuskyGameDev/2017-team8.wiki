@@ -25,14 +25,15 @@ Project Scope
     Jacob Wolo
          Unit Design/Coding
     Jacob Gust
-        Sound Design
-Colin Hogue
-UI Design/Coding
+         Sound Design
+    Colin Hogue
+         UI Design/Coding
 
 Influences (Brief)
-    - <Influence #1>
-        - Advanced Wars
-- The decision to create a 2D game came about after considering previous titles, Advanced Wars being one of them. Given a long break from the last Advanced Wars title being released we decided to bring that gameplay back into the spotlight. Taking inspiration from its turn based combat and it's Rock-Paper-Scissors style of units.
+<Influence #1>
+    Advanced Wars
+
+    The decision to create a 2D game came about after considering previous titles, Advanced Wars being one of them.      Given a long break from the last Advanced Wars title being released we decided to bring that gameplay back into the spotlight. Taking inspiration from its turn based combat and it's Rock-Paper-Scissors style of units.
     - <Influence #2>
         - Dishonored
         - After talking about the gameplay inspiration we decided upon a Steampunk style art design. For a frame of reference we settled upon using Dishonored for inspiration, as it is a game that we’re familiar with. We will be utilizing the stylistic divide between the lower class and the upper class.
