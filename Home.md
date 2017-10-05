@@ -17,6 +17,7 @@ Project Scope
 6 team members
 
     Josh Bauer
+
     -2D Artist/Implementation
     Trevor Hamilton
     -Pathfinding/AI Programmer
