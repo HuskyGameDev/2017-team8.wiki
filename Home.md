@@ -105,18 +105,18 @@ The Player can obtain contraband via acquisition on the field either from defeat
 
 ## Story and Gameplay #
 
-## Story (Brief) #
+#### Story (Brief) #
 
 Lower Class citizens have had enough of the upper class treating them as sub-human, and are staging a revolt.
-## Story (Detailed) #
+#### Story (Detailed) #
 
 In a sprawling cityscape know as the machine, an upper class has risen above all other classes over several generations, feeding on the labor of the lower classes. Overtime their view on the lower classes has diminished, now to the point of almost viewing them as subhuman. Gangs of lower-class citizens have formed and are fed up with their treatment by the upper class. Utilizing the steam based tools that they can find, these “Steampunks” are intent on tearing down the foundations laid by the upper class.
 
-## Gameplay (Brief) #
+#### Gameplay (Brief) #
 
 The player will choose from a variety of commanders while trying to take control of several territories located in The Machine.
  
-## Gameplay (Detailed) #
+#### Gameplay (Detailed) #
 
 The Machine will be comprised of roughly 6-7 Territories, each captured territory increasing the difficulty of the next captured territory. The Player can choose from a variety of commanders that either suits their playstyle, or is more beneficial for a given map. When capturing a territory, the Player will enter the combat view, in which they will control an initial amount of units in a first assault of the territory. From looting and defeating enemies the Player will be able to recruit more units to try and reach the end-goal of eliminating all enemy presence on the map. Once this is achieved, the territory will be captured.
 
