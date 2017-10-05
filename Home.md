@@ -15,16 +15,16 @@ Project Scope
 * Creation within a year, rather than a semester
 
 6 team members
-     Josh Bauer
-     -2D Artist/Implementation
-     Trevor Hamilton
-     P-athfinding/AI Programmer
-     Derrick Smith
-     -Map Design/Coding
-     Jacob Wolo
-     -Unit Design/Coding
-     Jacob Gust
-     -Sound Design
+    Josh Bauer
+    -2D Artist/Implementation
+    Trevor Hamilton
+    -Pathfinding/AI Programmer
+    Derrick Smith
+    -Map Design/Coding
+    Jacob Wolo
+    -Unit Design/Coding
+    Jacob Gust
+    -Sound Design
 Colin Hogue
 UI Design/Coding
 
