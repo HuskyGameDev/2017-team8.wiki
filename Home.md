@@ -31,7 +31,7 @@ Project Scope
 
 Influences (Brief)
 
-<Influence #1>
+#<Influence #1>#
 
 Advanced Wars
 
