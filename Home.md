@@ -12,25 +12,21 @@ Theme / Setting / Genre
 Targeted platforms
     Personal Computers
 Project Scope 
-    <Game Time Scale>
 * Creation within a year, rather than a semester
-<Team Size>
-    6 team members
-        * Josh Bauer
-            - 2D Artist/Implementation
-        * Trevor Hamilton
-            - Pathfinding/AI Programmer
-        * Derrick Smith
-            - Map Design/Coding
-        * Jacob Wolo
-            - Unit Design/Coding
-        * Jacob Gust
-            - Sound Design
-        * Colin Hogue
-            - UI Design/Coding
 
-
-
+6 team members
+     Josh Bauer
+     -2D Artist/Implementation
+     Trevor Hamilton
+     P-athfinding/AI Programmer
+     Derrick Smith
+     -Map Design/Coding
+     Jacob Wolo
+     -Unit Design/Coding
+     Jacob Gust
+     -Sound Design
+Colin Hogue
+UI Design/Coding
 
 Influences (Brief)
     - <Influence #1>
