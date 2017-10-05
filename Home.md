@@ -15,6 +15,7 @@ Project Scope
 * Creation within a year, rather than a semester
 
 6 team members
+
     Josh Bauer
     -2D Artist/Implementation
     Trevor Hamilton
