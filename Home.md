@@ -138,9 +138,9 @@ The Machine will be comprised of roughly 6-7 Territories, each captured territor
 
 Sound
 
-        Selection Audio
-        Firing Audio
-        Ambient Noise
+    Selection Audio
+    Firing Audio
+    Ambient Noise
 
 Code
 
@@ -154,22 +154,22 @@ NPC Scripts
  
 Animation
 
-        NPC
-
-            Explosions
-            Death animations
-            Firing Animations
-
-
-
+    NPC
+       Explosions
+       Death animations
+       Firing Animations
 
 ## Schedule #
-    <Object #1>
+
+<Object #1>
+
         World Map/Territories
             Milestone 1
             Milestone 2
             Etc.
-    <Object #2>
+
+<Object #2>
+
         Unit Art
             Basic infantry for both sides 
             Commander portraits
@@ -177,31 +177,41 @@ Animation
             Advanced infantry for both sides
             Basic vehicle units for both sides
 
-    <Object #3>
+
+<Object #3>
+
         Pathfinding/AI
             Object Traversal of a grid with no constraints
             Object Traversal of a grid with distance constraints
            Object Traversal autonomously applied
             Object Traversal with some reason.
-    <Object #4>
+
+<Object #4>
+
         Sound
             Basic Interaction Audio
             Ambient Music
             Combat SFX
-   <Object #5>
+
+<Object #5>
+
         Units
             Unit Object Creation
             Unit Object Implementation
             Unit Object Permutations
             Commander Creation
             Commander/Unit Interaction
-    <Object #6>
+
+<Object #6>
+
         Maps
            Default Array
             Basic Tile Information
             Special Tiles
             Multiple Map Setups
-    <Object #7>
+
+<Object #7>
+
         UI
             Camera Movement with wasd
             Camera Scaling with Mouse Wheel
