@@ -72,7 +72,7 @@ In the game there will be two sides, or commanders, opposing each other. Each co
 
 During each commander’s turn, the commander can build however many units his resources allow, move units within the scope of their movement range, attack enemy units, or do nothing and continue to build resources. Once one commander’s turn is done, the other commander gets to perform the same kind of tasks. These turns go back and forth until one commander is victorious over the other. 
 
-<Core Gameplay Mechanic #2>
+#### <Core Gameplay Mechanic #2> #
 
 Commander Skills
 
@@ -82,7 +82,7 @@ There will be unique commanders in the game with specific passive abilities and 
 
 Each commander will have unique passive abilities such as cheaper units or stronger, more expensive units. Each commander will also have unique traits such as persuasive and rash, or focused and experienced. Different commanders will change how the player makes decisions in terms of units and resource management. 
 
-<Core Gameplay Mechanic #3>
+#### <Core Gameplay Mechanic #3> #
 
 Rock Paper Scissor Units
             
@@ -92,7 +92,7 @@ Sterling’s Engine will feature several different classes of Units. All of thes
             
 Each unit will have its greater, as well as its lesser. Low health low cost units will be decimated by the greater high health high AoE damage units who are in turn decimated by the low health high single target damage units who are once again decimated by the swarms of low health low cost units.
 
-<Core Gameplay Mechanic #4>
+#### <Core Gameplay Mechanic #4> #
         
 Resource based Unit acquisition
             
@@ -103,101 +103,101 @@ Each unit will also have an associated Cost with it. This is the Contraband cost
 The Player can obtain contraband via acquisition on the field either from defeating enemies or looting locations. With this contraband they can recruit more units into the fray. Starting contraband will be limited and can be influenced by commander choice, adding in another tactical element to the game.
 
 
-###Story and Gameplay
+## Story and Gameplay #
 
-Story (Brief)
+## Story (Brief) #
 
 Lower Class citizens have had enough of the upper class treating them as sub-human, and are staging a revolt.
-Story (Detailed)
+## Story (Detailed) #
 
 In a sprawling cityscape know as the machine, an upper class has risen above all other classes over several generations, feeding on the labor of the lower classes. Overtime their view on the lower classes has diminished, now to the point of almost viewing them as subhuman. Gangs of lower-class citizens have formed and are fed up with their treatment by the upper class. Utilizing the steam based tools that they can find, these “Steampunks” are intent on tearing down the foundations laid by the upper class.
 
-Gameplay (Brief)
-The player will choose from a variety of commanders while trying to take control of several territories located in The Machine. 
-Gameplay (Detailed)
-<Go into as much detail as needs be>
-<Spare no detail>
-<Combine this with the game mechanics section above>
+## Gameplay (Brief) #
+
+The player will choose from a variety of commanders while trying to take control of several territories located in The Machine.
+ 
+## Gameplay (Detailed) #
+
 The Machine will be comprised of roughly 6-7 Territories, each captured territory increasing the difficulty of the next captured territory. The Player can choose from a variety of commanders that either suits their playstyle, or is more beneficial for a given map. When capturing a territory, the Player will enter the combat view, in which they will control an initial amount of units in a first assault of the territory. From looting and defeating enemies the Player will be able to recruit more units to try and reach the end-goal of eliminating all enemy presence on the map. Once this is achieved, the territory will be captured.
 
 
-Assets Needed
+## Assets Needed #
 
-- 2D
-    - Textures
-        - Buildings
-        - Roads
-        - Pipes
-        - Infantry Units
-        - Vehicle Units
-        - Commander Portraits
-- Sound
-        - Selection Audio
-        - Firing Audio
-        - Ambient Noise
-- Code
-    - Character Scripts (Player Pawn/Player Controller)
-    - Ambient Scripts (Runs in the background)
-    - Scrolling Combat Camera (moves camera based on mouse position)
-    -
-- NPC Scripts
-    - Enemy Unit AI
-    - 
-- Animation
-        - NPC
-            - Explosions
-            - Death animations
-            - Firing Animations
+2D
+    Textures
+        Buildings
+        Roads
+        Pipes
+        Infantry Units
+        Vehicle Units
+        Commander Portraits
+Sound
+        Selection Audio
+        Firing Audio
+        Ambient Noise
+Code
+    Character Scripts (Player Pawn/Player Controller)
+    Ambient Scripts (Runs in the background)
+    Scrolling Combat Camera (moves camera based on mouse position)
 
-
+NPC Scripts
+    Enemy Unit AI
+ 
+Animation
+        NPC
+            Explosions
+            Death animations
+            Firing Animations
 
 
-Schedule
-    - <Object #1>
-        - World Map/Territories
-            - Milestone 1
-            - Milestone 2
-            - Etc.
-    - +<Object #2>
-        - Unit Art
-            - Basic infantry for both sides 
-            - Commander portraits
-            - Basic animations
-            - Advanced infantry for both sides
-            - Basic vehicle units for both sides
 
-    - <Object #3>
-        - Pathfinding/AI
-            - Object Traversal of a grid with no constraints
-            - Object Traversal of a grid with distance constraints
-            - Object Traversal autonomously applied
-            - Object Traversal with some reason.
-    - <Object #4>
-        - Sound
-            - Basic Interaction Audio
-            - Ambient Music
-            - Combat SFX
-    - <Object #5>
-        - Units
-            - Unit Object Creation
-            - Unit Object Implementation
-            - Unit Object Permutations
-            - Commander Creation
-            - Commander/Unit Interaction
-    - <Object #6>
-        - Maps
-            - Default Array
-            - Basic Tile Information
-            - Special Tiles
-            - Multiple Map Setups
-    - <Object #7>
-        - UI
-            - Camera Movement with wasd
-            - Camera Scaling with Mouse Wheel
-            - Camera Movement with edge-of screen
-- Right-click drop down menu
-- Right-click drop down menu on Units
-- Infopane on unit hover (mouse)
-- Screen Information Tiles
-            - Combat Overlay (combat UI)
-            - Fog of War
+
+## Schedule #
+    <Object #1>
+        World Map/Territories
+            Milestone 1
+            Milestone 2
+            Etc.
+    <Object #2>
+        Unit Art
+            Basic infantry for both sides 
+            Commander portraits
+           Basic animations
+            Advanced infantry for both sides
+            Basic vehicle units for both sides
+
+    <Object #3>
+        Pathfinding/AI
+            Object Traversal of a grid with no constraints
+            Object Traversal of a grid with distance constraints
+           Object Traversal autonomously applied
+            Object Traversal with some reason.
+    <Object #4>
+        Sound
+            Basic Interaction Audio
+            Ambient Music
+            Combat SFX
+   <Object #5>
+        Units
+            Unit Object Creation
+            Unit Object Implementation
+            Unit Object Permutations
+            Commander Creation
+            Commander/Unit Interaction
+    <Object #6>
+        Maps
+           Default Array
+            Basic Tile Information
+            Special Tiles
+            Multiple Map Setups
+    <Object #7>
+        UI
+            Camera Movement with wasd
+            Camera Scaling with Mouse Wheel
+            Camera Movement with edge-of screen 
+            Right-click drop down menu
+            Right-click drop down menu on Units
+            Infopane on unit hover (mouse)
+            Screen Information Tiles
+            Combat Overlay (combat UI)
+            Fog of War
