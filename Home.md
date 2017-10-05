@@ -139,7 +139,7 @@ Schedule
             - Milestone 1
             - Milestone 2
             - Etc.
-    - <Object #2>
+    - +<Object #2>
         - Unit Art
             - Basic infantry for both sides 
             - Commander portraits
