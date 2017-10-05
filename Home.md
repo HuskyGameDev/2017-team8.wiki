@@ -50,49 +50,60 @@ Pokemon
 The sprite style art as well as the 2D overview with disproportionate views allowing for easier identification of rotation and direction of a character/unit.
 We’ve decided to base our game art off of Pokemon because it is an iconic game that implements its art style well and the art style used fits well with the game mechanics we will be using.
 
-The elevator Pitch
-<A 60 second pitch for your game.> 
+
+The Elevator Pitch
+ 
 Sterling's Engine develops the conflict within a steampunk metropolis, The Machine. Join the lower class Steam Punks as they fight the oppressive upper class forces, rallying neighborhoods and stealing technology along the way. Or join the upper ranks of the The Machine’s army and control the city by force. The Machine needs a commander, which one will you choose?
 
 
 What sets this project apart?
-    - Steampunk Aesthetic
-    - Believable World Setting
+    Steampunk Aesthetic
+    Believable World Setting
+
 Core Gameplay Mechanics (Detailed)
-    - <Core Gameplay Mechanic #1>
-        - Turn Based Combat
-            In the game there will be two sides, or commanders, opposing each other. Each commander will be able to build units, move units, attack units, or do nothing while it is their turn. Once their turn is done, the other commander now gets to build units, move units, attack units, or do nothing.
-        - <How it works>
-            During each commander’s turn, the commander can build however many units his resources allow, move units within the scope of their movement range, attack enemy units, or do nothing and continue to build resources. Once one commander’s turn is done, the other commander gets to perform the same kind of tasks. These turns go back and forth until one commander is victorious over the other. 
-    - <Core Gameplay Mechanic #2>
-        - Commander Skills
-            There will be unique commanders in the game with specific passive abilities and features. Some of the features will be gain a certain amount of contraband(resources) at the beginning of the match, cheaper units, or stronger, more expensive units.
-        - <How it works>
-            Each commander will have unique passive abilities such as cheaper units or stronger, more expensive units. Each commander will also have unique traits such as persuasive and rash, or focused and experienced. Different commanders will change how the player makes decisions in terms of units and resource management. 
-    - <Core Gameplay Mechanic #3>
-        - Rock Paper Scissor Units
-            Sterling’s Engine will feature several different classes of Units. All of these units will have their own strength and weaknesses. This will add in another layer of strategy for players. Allowing them to set up traps for enemy units at a minimal cost. Or be punished by not observing the state of the field.
-        - <How it works>
-            Each unit will have its greater, as well as its lesser. Low health low cost units will be decimated by the greater high health high AoE damage units who are in turn decimated by the low health high single target damage units who are once again decimated by the swarms of low health low cost units.
-    - <Core Gameplay Mechanic #4>
-        - Resource based Unit acquisition
-            Each unit will also have an associated Cost with it. This is the Contraband cost. This plays a part in both commander features as well as the Rock Paper Scissors gameplay mechanic.
-        - <How it works>
-            The Player can obtain contraband via acquisition on the field either from defeating enemies or looting locations. With this contraband they can recruit more units into the fray. Starting contraband will be limited and can be influenced by commander choice, adding in another tactical element to the game.
+
+<Core Gameplay Mechanic #1>
+
+Turn Based Combat
+
+In the game there will be two sides, or commanders, opposing each other. Each commander will be able to build units, move units, attack units, or do nothing while it is their turn. Once their turn is done, the other commander now gets to build units, move units, attack units, or do nothing.
+
+<How it works>
+
+During each commander’s turn, the commander can build however many units his resources allow, move units within the scope of their movement range, attack enemy units, or do nothing and continue to build resources. Once one commander’s turn is done, the other commander gets to perform the same kind of tasks. These turns go back and forth until one commander is victorious over the other. 
+
+<Core Gameplay Mechanic #2>
+
+Commander Skills
+
+There will be unique commanders in the game with specific passive abilities and features. Some of the features will be gain a certain amount of contraband(resources) at the beginning of the match, cheaper units, or stronger, more expensive units.
+
+<How it works>
+
+Each commander will have unique passive abilities such as cheaper units or stronger, more expensive units. Each commander will also have unique traits such as persuasive and rash, or focused and experienced. Different commanders will change how the player makes decisions in terms of units and resource management. 
+
+<Core Gameplay Mechanic #3>
+
+Rock Paper Scissor Units
+            
+Sterling’s Engine will feature several different classes of Units. All of these units will have their own strength and weaknesses. This will add in another layer of strategy for players. Allowing them to set up traps for enemy units at a minimal cost. Or be punished by not observing the state of the field.
+
+<How it works>
+            
+Each unit will have its greater, as well as its lesser. Low health low cost units will be decimated by the greater high health high AoE damage units who are in turn decimated by the low health high single target damage units who are once again decimated by the swarms of low health low cost units.
+
+<Core Gameplay Mechanic #4>
+        
+Resource based Unit acquisition
+            
+Each unit will also have an associated Cost with it. This is the Contraband cost. This plays a part in both commander features as well as the Rock Paper Scissors gameplay mechanic.
+
+<How it works>
+            
+The Player can obtain contraband via acquisition on the field either from defeating enemies or looting locations. With this contraband they can recruit more units into the fray. Starting contraband will be limited and can be influenced by commander choice, adding in another tactical element to the game.
 
 
-
-
-
-
-
-
-
-
-
-
-
-Story and Gameplay
+###Story and Gameplay
 
 Story (Brief)
 
