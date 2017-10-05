@@ -222,3 +222,356 @@ Animation
             Screen Information Tiles
             Combat Overlay (combat UI)
             Fog of War
+
+# Detail #
+
+Game Overview:
+
+World:
+
+Steampunk
+
+
+Turn Based
+
+Turns are based on commanders
+
+Each Unit moves [x] per turn
+
+Units have different movement patterns, how far they can move
+
+-Each unit moves [x] spaces per commander turn
+
+2D Top-Down
+
+Gameplay:
+
+
+Movement
+
+
+Units have a set amount of spaces that they can move
+
+Some terrain will be impassible.
+
+Movement can be prevented by other units.
+
+Units cannot stack on a tile
+
+Depending on other units, a unit may pass through a unit as if it were not there, but cannot stop on said unit.
+
+
+Unit Basics
+
+
+Units can be a wall to other units
+Unit Cost is Fixed, higher tiers costing more
+Follow a rock paper scissors formula, having weaknesses and strengths against other units
+
+
+Unit Types
+
+
+Infantry
+
+Basic Infantry(Mugger/Enforcer)
+
+Move: 3
+
+Health: 3
+
+Weak to all forms of combat vehicles and anti-infantry 
+
+Effective against other basic infantry and medics
+
+Ineffective against all vehicles
+
+Cost: ?
+
+Range: 1
+
+Damage: Single Target, 1 dmg
+
+
+Flamethrower
+
+
+Move: 2
+
+Health: 3
+
+Weak to all combat vehicles and snipers
+
+Effective against basic infantry and medics
+
+Ineffective against all vehicles. Possibly ineffective, or deals normal damage, against other flamethrowers
+Cost: ?
+
+Range: 1
+
+Damage: Single target, 1 dmg, if attacking infantry 3 dmg
+
+Balance ideas/worries
+
+Can add some sort of AOE attack to hit multiple targets
+
+Can gain reduced damage from basic infantry and other flamethrowers
+
+Worse than Sniper unless there is a massive cost difference or this class gets some sort of utility or difference in its unit effectiveness
+
+
+Sniper
+
+
+Move: 3
+
+Health: 3
+
+Weak to all combat vehicles and anti-infantry
+
+Effective against all forms of infantry
+
+Ineffective against vehicles 
+
+Cost: ?
+
+Range: 2-3
+
+Damage: Single target, 1 dmg, if attacking infantry 3 dmg
+
+Balance ideas/worries
+
+Not able to counter attack or be counter attacked
+
+Medic
+
+Move: 3
+
+Health: 3
+
+Weak to all combat units
+
+No combat capabilities
+
+Restores health to wounded infantry units. Possibly can restore health to damaged vehicles
+
+Cost: ?
+
+Range: 1
+
+Healing:: Single target
+
+
+Recon(Punks)
+
+
+Move: 6
+
+Health: 3
+
+Weak to all Combat vehicles and anti-infantry
+
+Effective against infantry
+
+Ineffective against vehicles
+
+Cost: ?
+
+Range: 1
+
+Damage: Single target, 1 dmg 
+
+Balance ideas/concerns
+
+Make it permanently airborne to remove terrain movement restrictions and increase effectiveness against ground based infantry but still consider it infantry
+
+Only make movement air based to remove terrain movement restrictions. This will keep its current weaknesses and strengths.
+
+Worries with infantry based recon is that it is arguably worse in every possible way compared to a vehicular recon unit. Will be vulnerable to anti-infantry and still only deal regular damage to them. 
+
+
+Vehicles
+
+
+Moto-bike recon(UE)
+
+
+Move: 6
+
+Health: 5
+
+Weak to combat vehicles 
+
+Effective against other recon and infantry
+
+Ineffective against Combat vehicles
+
+Cost: ?
+
+Range: 1
+
+Damage: Single target, 2 dmg
+
+
+Tank
+
+
+Move: 4 or 5
+
+Health: 10
+
+Weak against artillery
+
+Effective against everything
+
+Cost: ?
+
+Range: 1
+
+Damage: Single target, 5 dmg
+
+Balance ideas/worries
+
+Possibly split into light and heavy tank
+
+
+Artillery
+
+
+Move: 4
+
+Health: 4
+
+Weak against all forms of attack
+
+Effective against all units
+
+Cost: ?
+
+Range: 2-5
+
+Damage: AOE, 5 dmg
+
+Example of how I’m imagining the unit would fire. https://youtu.be/mFmSP7_crtM?t=2m23s
+It would function similarly to how the missile silo targeting works in the above video
+
+Balance ideas/worries
+
+This unit could target single units and deal splash damage to the area around the targeted unit
+The splash damage idea might make the unit too strong
+
+
+Troop Transport
+
+
+Move: 5
+
+Weak against all forms of attack
+
+Cost: ?
+
+
+Air
+
+
+Zeppelin
+
+
+Story based unit that will probably only appear in certain maps/missions
+
+
+Commanders
+
+
+SteamPunk Commander
+
+Decreases cost of all units
+
+Increases contraband received 
+
+Decreases effectiveness of all units?
+
+
+Upper Echelon Commander
+
+Increased cost of all units
+
+Increases effectiveness of all units
+
+
+Resource
+
+Contraband
+
+Generates from controlled buildings/places on the map
+
+Gained from killing/looting enemy units
+
+
+Terrain Types
+
+
+Road/Street
+
+Increase vehicle movement by 1
+
+
+Sidewalk(Maybe)
+
+Increase infantry movement by 1
+
+
+Broken Tiles
+
+Reduce movement by 1
+
+
+Wall
+
+Can’t be moved through
+
+
+Ruins
+
+Reduces movement speed by 1
+
+Adds some defensive bonus to unit occupying this tile
+
+
+Building Types
+
+
+HQ
+
+Can be captured
+
+If captured the mission is lost
+
+Produces contraband
+
+
+Base Camp
+
+Produces infantry units
+
+Can be captured
+
+Might consolidate base camp and factory into one building
+
+
+Factory
+
+Produces vehicle units
+
+Can be captured
+
+Might consolidate base camp and factory into one building
+
+
+Store/Front
+
+Produces contraband
+
+Can be captured
+
+
