@@ -15,7 +15,7 @@ Targeted platforms
 
 Project Scope 
 
-Creation within a year, rather than a semester
+    Creation within a year, rather than a semester
 
 6 team members
 
