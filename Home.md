@@ -17,16 +17,15 @@ Project Scope
 6 team members
 
     Josh Bauer
-
-    -2D Artist/Implementation
+         2D Artist/Implementation
     Trevor Hamilton
-    -Pathfinding/AI Programmer
+         Pathfinding/AI Programmer
     Derrick Smith
-    -Map Design/Coding
+         Map Design/Coding
     Jacob Wolo
-    -Unit Design/Coding
+         Unit Design/Coding
     Jacob Gust
-    -Sound Design
+        Sound Design
 Colin Hogue
 UI Design/Coding
 
