@@ -1,30 +1,30 @@
 Overview
 
 Theme / Setting / Genre
-    - 2D Steampunk Dystopian Turn Based Game 
+    *  2D Steampunk Dystopian Turn Based Game 
 Core Gameplay Mechanics Brief
-    - Turned Based Combat
-    - Rock/Paper/Scissors Units
-    - Resource Management
-    - Battlefield Control
+    Turned Based Combat
+    Rock/Paper/Scissors Units
+    Resource Management
+    Battlefield Control
 Targeted platforms
-    - Personal Computers
+    Personal Computers
 Project Scope 
-    - <Game Time Scale>
-- Creation within a year, rather than a semester
-- <Team Size>
-    - 6 team members
-        - Josh Bauer
+    <Game Time Scale>
+* Creation within a year, rather than a semester
+<Team Size>
+    6 team members
+        * Josh Bauer
             - 2D Artist/Implementation
-        - Trevor Hamilton
+        * Trevor Hamilton
             - Pathfinding/AI Programmer
-        - Derrick Smith
+        * Derrick Smith
             - Map Design/Coding
-        - Jacob Wolo
+        * Jacob Wolo
             - Unit Design/Coding
-        - Jacob Gust
+        * Jacob Gust
             - Sound Design
-        - Colin Hogue
+        * Colin Hogue
             - UI Design/Coding
 
 
