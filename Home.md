@@ -127,6 +127,7 @@ The Machine will be comprised of roughly 6-7 Territories, each captured territor
 ## Assets Needed #
 
 2D
+
     Textures
         Buildings
         Roads
@@ -134,20 +135,27 @@ The Machine will be comprised of roughly 6-7 Territories, each captured territor
         Infantry Units
         Vehicle Units
         Commander Portraits
+
 Sound
+
         Selection Audio
         Firing Audio
         Ambient Noise
+
 Code
+
     Character Scripts (Player Pawn/Player Controller)
     Ambient Scripts (Runs in the background)
     Scrolling Combat Camera (moves camera based on mouse position)
 
 NPC Scripts
+
     Enemy Unit AI
  
 Animation
+
         NPC
+
             Explosions
             Death animations
             Firing Animations
