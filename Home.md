@@ -29,21 +29,21 @@ Project Scope
     Colin Hogue
          UI Design/Coding
 
-Influences (Brief)
+## Influences (Brief) ##
 
-#<Influence #1>#
+#### <Influence #1> ####
 
 Advanced Wars
 
 The decision to create a 2D game came about after considering previous titles, Advanced Wars being one of them.      Given a long break from the last Advanced Wars title being released we decided to bring that gameplay back into the spotlight. Taking inspiration from its turn based combat and it's Rock-Paper-Scissors style of units.
 
-<Influence #2>
+#### <Influence #2> ####
 
 Dishonored
 
 After talking about the gameplay inspiration we decided upon a Steampunk style art design. For a frame of reference we settled upon using Dishonored for inspiration, as it is a game that we’re familiar with. We will be utilizing the stylistic divide between the lower class and the upper class.
 
-<Influence #3>
+#### <Influence #3> #
 
 Pokemon
 
@@ -51,18 +51,18 @@ The sprite style art as well as the 2D overview with disproportionate views allo
 We’ve decided to base our game art off of Pokemon because it is an iconic game that implements its art style well and the art style used fits well with the game mechanics we will be using.
 
 
-The Elevator Pitch
+## The Elevator Pitch #
  
 Sterling's Engine develops the conflict within a steampunk metropolis, The Machine. Join the lower class Steam Punks as they fight the oppressive upper class forces, rallying neighborhoods and stealing technology along the way. Or join the upper ranks of the The Machine’s army and control the city by force. The Machine needs a commander, which one will you choose?
 
 
-What sets this project apart?
+## What sets this project apart? #
     Steampunk Aesthetic
     Believable World Setting
 
-Core Gameplay Mechanics (Detailed)
+## Core Gameplay Mechanics (Detailed) #
 
-<Core Gameplay Mechanic #1>
+#### <Core Gameplay Mechanic #1> #
 
 Turn Based Combat
 
