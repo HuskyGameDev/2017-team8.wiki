@@ -30,17 +30,21 @@ Project Scope
          UI Design/Coding
 
 Influences (Brief)
-<Influence #1>
-    Advanced Wars
 
-    The decision to create a 2D game came about after considering previous titles, Advanced Wars being one of them.      Given a long break from the last Advanced Wars title being released we decided to bring that gameplay back into the spotlight. Taking inspiration from its turn based combat and it's Rock-Paper-Scissors style of units.
-    - <Influence #2>
-        - Dishonored
-        - After talking about the gameplay inspiration we decided upon a Steampunk style art design. For a frame of reference we settled upon using Dishonored for inspiration, as it is a game that we’re familiar with. We will be utilizing the stylistic divide between the lower class and the upper class.
-    - <Influence #3>
-        - Pokemon
-        - The sprite style art as well as the 2D overview with disproportionate views allowing for easier identification of rotation and direction of a character/unit.
-- We’ve decided to base our game art off of Pokemon because it is an iconic game that implements its art style well and the art style used fits well with the game mechanics we will be using.
+<Influence #1>
+Advanced Wars
+
+The decision to create a 2D game came about after considering previous titles, Advanced Wars being one of them.      Given a long break from the last Advanced Wars title being released we decided to bring that gameplay back into the spotlight. Taking inspiration from its turn based combat and it's Rock-Paper-Scissors style of units.
+
+<Influence #2>
+Dishonored
+
+After talking about the gameplay inspiration we decided upon a Steampunk style art design. For a frame of reference we settled upon using Dishonored for inspiration, as it is a game that we’re familiar with. We will be utilizing the stylistic divide between the lower class and the upper class.
+
+<Influence #3>
+Pokemon
+The sprite style art as well as the 2D overview with disproportionate views allowing for easier identification of rotation and direction of a character/unit.
+We’ve decided to base our game art off of Pokemon because it is an iconic game that implements its art style well and the art style used fits well with the game mechanics we will be using.
 
 The elevator Pitch
 <A 60 second pitch for your game.> 
