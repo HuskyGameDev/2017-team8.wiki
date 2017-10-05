@@ -1,12 +1,14 @@
 Overview
 
 Theme / Setting / Genre
-    * 2D Steampunk Dystopian Turn Based Game
-Core Gameplay Mechanics Brief
-    * Turned Based Combat
-*     Rock/Paper/Scissors Units
-*     Resource Management
-*     Battlefield Control
+
+    2D Steampunk Dystopian Turn Based Game
+
+    Core Gameplay Mechanics Brief
+    Turned Based Combat
+Rock/Paper/Scissors Units
+Resource Management
+Battlefield Control
 Targeted platforms
     Personal Computers
 Project Scope 
